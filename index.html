@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Studio Aurelia - Vintage-inspired design studio specializing in brand identities for cafés, bookstores, and artisan labels.">
+  <title>Studio Aurelia • Vintage Design Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#intro" class="brand">Studio Aurelia</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#intro" class="nav-link active">Intro</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#journal" class="nav-link">Journal</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="intro" class="band band-intro">
+    <div class="band-content fade">
+      <div class="intro-main">
+        <p class="eyebrow">Vintage-inspired visuals</p>
+        <h1>Design that feels familiar, yet new.</h1>
+        <p class="lead">
+          Studio Aurelia blends warm tones, soft grain, and timeless typography
+          to craft brands that feel like they've always existed.
+        </p>
+        <div class="intro-actions">
+          <button class="btn-primary" type="button" data-scroll-to="portfolio">View selected work</button>
+          <button class="btn-ghost" type="button" id="downloadBtn">Download portfolio</button>
+        </div>
+      </div>
+      <div class="intro-aside">
+        <div class="stats-card">
+          <p class="stats-label">Selected highlights</p>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-number" data-count="24">0</span>
+              <span class="stat-text">brand identities</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-count="8">0</span>
+              <span class="stat-text">years of practice</span>
+            </div>
+          </div>
+          <p class="stats-note">
+            Focusing on cafés, bookstores, and small artisan labels.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="band band-portfolio">
+    <div class="band-content fade">
+      <header class="band-header">
+        <h2>Portfolio</h2>
+        <p>Three projects that capture the studio's tone and style.</p>
+      </header>
+      <div class="grid">
+        <article class="project-card fade" tabindex="0">
+          <span class="pill">Identity</span>
+          <h3>Marrow Coffee House</h3>
+          <p>
+            Logotype, menu system, and packaging using deep espresso tones and
+            hand-drawn elements.
+          </p>
+          <button class="link-btn" type="button">View case study →</button>
+        </article>
+        <article class="project-card fade" tabindex="0">
+          <span class="pill">Editorial</span>
+          <h3>Quiet Rooms Magazine</h3>
+          <p>
+            A quarterly print layout exploring slow interiors and analogue
+            photography.
+          </p>
+          <button class="link-btn" type="button">See spreads →</button>
+        </article>
+        <article class="project-card fade" tabindex="0">
+          <span class="pill">Packaging</span>
+          <h3>Ember Candle Co.</h3>
+          <p>
+            Matte labels with muted browns and serif typography for a set of
+            small-batch candles.
+          </p>
+          <button class="link-btn" type="button">Unbox the series →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" class="band band-journal">
+    <div class="band-content fade">
+      <header class="band-header">
+        <h2>Journal notes</h2>
+        <p>Process fragments, color tests, and studio thoughts.</p>
+      </header>
+      <div class="journal-list">
+        <article class="journal-item fade" tabindex="0">
+          <time class="date" datetime="2025-04">APR 2025</time>
+          <h3>Designing with limited palettes</h3>
+          <p>
+            Why restricting colors to four or five tones can make a brand feel
+            intentional and calm.
+          </p>
+        </article>
+        <article class="journal-item fade" tabindex="0">
+          <time class="date" datetime="2025-02">FEB 2025</time>
+          <h3>Texture as memory</h3>
+          <p>
+            Using paper grain, noise, and subtle blur to trigger nostalgia
+            without feeling "old".
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band band-contact">
+    <div class="band-content fade">
+      <header class="band-header">
+        <h2>Say hello</h2>
+        <p>Available for select collaborations and long-term brand care.</p>
+      </header>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="note">Project outline</label>
+          <textarea id="note" name="note" rows="4" placeholder="A short description..." required></textarea>
+          <span class="error-msg"></span>
+        </div>
+        <button class="btn-primary" type="submit">
+          <span class="btn-text">Send enquiry</span>
+          <span class="btn-loading">Sending...</span>
+        </button>
+        <div class="form-success">Thank you! We'll be in touch soon.</div>
+      </form>
+      <p class="footnote">
+        Response within 2–3 business days. No mailing lists, no automated replies.
+      </p>
+    </div>
+  </section>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+  
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
